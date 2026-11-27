@@ -52,12 +52,12 @@ export default function Preloader({ onComplete }) {
         <div
           className={`inline-flex items-center justify-center rounded-2xl backdrop-blur-md px-6 py-3 transition-all duration-700 ease-out ${
             phase === 'glow'
-              ? 'border border-green-400/70 bg-white/60 ring-2 ring-green-400/50'
+              ? 'border border-eco-400/70 bg-white/60 ring-2 ring-eco-400/50'
               : 'border border-slate-200/70 bg-white/80'
           }`}
         >
           <img
-            src="/logo-amazonas-tech.png"
+            src="/amazonas-tech-logo-color.png"
             alt="Amazonas Tech, C.A."
             className="mx-auto h-24 w-auto sm:h-28 md:h-32 lg:h-36"
           />

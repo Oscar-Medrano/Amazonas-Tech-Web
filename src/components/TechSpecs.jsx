@@ -136,15 +136,15 @@ export default function TechSpecs() {
   }, [active, images.length])
 
   return (
-    <section id="servicios" className="relative overflow-hidden border-t border-slate-200 bg-gradient-to-b from-green-100/80 via-green-50/50 to-green-50/50 py-20 sm:py-28">
+    <section id="servicios" className="relative overflow-hidden border-t border-slate-200 bg-gradient-to-b from-eco-100/80 via-eco-50/50 to-eco-50/50 py-20 sm:py-28">
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
         <div className="absolute inset-0 grid-lines opacity-40" />
-        <div className="absolute left-1/2 top-1/2 h-[34rem] w-[34rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-green-300/50 blur-[130px] animate-pulse-glow" />
+        <div className="absolute left-1/2 top-1/2 h-[34rem] w-[34rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-eco-300/50 blur-[130px] animate-pulse-glow" />
       </div>
 
       <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-3xl text-center">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.3em] text-green-600">Portafolio</p>
+          <p className="text-[11px] font-semibold uppercase tracking-[0.3em] text-eco-600">Portafolio</p>
           <h2 className="mt-5 text-3xl font-semibold leading-[1.12] tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
             Servicios <span className="text-gradient-titanium">Integrales</span>
           </h2>
@@ -166,8 +166,8 @@ export default function TechSpecs() {
                   aria-pressed={active === index}
                   className={`w-full whitespace-nowrap rounded-xl px-3 py-2.5 text-center text-sm lg:text-xs xl:text-sm font-semibold transition-all duration-300 ease-in-out lg:w-auto lg:rounded-full lg:px-4 lg:py-2 xl:px-5 ${
                     active === index
-                      ? 'bg-white text-green-700 shadow-sm ring-1 ring-slate-200'
-                      : 'text-slate-600 hover:text-slate-900'
+                      ? 'bg-white text-eco-700 shadow-sm ring-1 ring-slate-200'
+                      : 'text-slate-600 hover:text-eco-900'
                   }`}
                 >
                   {item.label}
@@ -201,7 +201,7 @@ export default function TechSpecs() {
             <ul className="mt-6 grid gap-3.5">
               {(tab.equipos || tab.specs).map((item) => (
                 <li key={item} className="flex items-start gap-3.5 text-[15px] leading-relaxed text-slate-600">
-                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-r from-green-600 to-green-500 text-white shadow-soft transition-all duration-300 ease-in-out hover:from-green-500 hover:to-green-400">
+                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-r from-eco-600 to-eco-500 text-white shadow-soft transition-all duration-300 ease-in-out hover:from-eco-500 hover:to-eco-400">
                     <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
                   </span>
                   {item}

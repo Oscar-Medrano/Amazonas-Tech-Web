@@ -55,7 +55,7 @@
   }
 
   :focus-visible {
-    @apply outline-none ring-2 ring-green-500/60 ring-offset-2 ring-offset-white;
+    @apply outline-none ring-2 ring-eco-500/60 ring-offset-2 ring-offset-white;
   }
 
   ::selection {
@@ -108,7 +108,7 @@
   }
 
   .text-gradient-eco {
-    @apply bg-gradient-to-r from-green-600 via-green-500 to-teal-600 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-eco-600 via-eco-500 to-eco-700 bg-clip-text text-transparent;
   }
 
   .text-gradient-titanium {
@@ -167,11 +167,11 @@
 
 @layer components {
   .btn-primary {
-    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-green-600 to-green-500 px-7 py-3.5 text-sm font-semibold text-white shadow-soft transition-all duration-300 ease-in-out;
+    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-eco-600 to-eco-500 px-7 py-3.5 text-sm font-semibold text-white shadow-soft transition-all duration-300 ease-in-out;
   }
 
   .btn-primary:hover {
-    @apply -translate-y-0.5 from-green-500 to-green-400 shadow-soft-lg;
+    @apply -translate-y-0.5 from-eco-500 to-eco-400 shadow-soft-lg;
   }
 
   .btn-primary:active {
@@ -193,7 +193,7 @@
   }
 
   .btn-secondary:hover {
-    @apply -translate-y-0.5 border-green-400 bg-green-50 text-green-700;
+    @apply -translate-y-0.5 border-eco-400 bg-eco-100 text-eco-700;
   }
 
   .btn-secondary:active {
@@ -205,7 +205,7 @@
   }
 
   .btn-glass:hover {
-    @apply -translate-y-0.5 border-green-300/70 bg-green-400/15 text-green-100;
+    @apply -translate-y-0.5 border-eco-300/70 bg-eco-400/15 text-eco-100;
   }
 
   .btn-glass:active {
@@ -221,7 +221,7 @@
   }
 
   .field-input:focus {
-    @apply border-green-500 outline-none ring-2 ring-green-500/25;
+    @apply border-eco-500 outline-none ring-2 ring-eco-500/25;
   }
 }
 

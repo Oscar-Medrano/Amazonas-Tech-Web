@@ -24,7 +24,7 @@ export default function Hero() {
             <div className="flex flex-col items-center">
               <div className="mx-auto inline-flex items-center justify-center rounded-2xl bg-white/70 px-4 py-2 sm:px-6 sm:py-3 animate-fade-up [animation-delay:100ms]">
             <img
-              src="/logo-amazonas-tech.png"
+              src="/amazonas-tech-logo-color.png"
               alt="Amazonas Tech, C.A."
               width="200"
               height="200"
@@ -34,7 +34,7 @@ export default function Hero() {
             />
               </div>
 
-              <div className="relative mx-auto mt-8 inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-3 text-2xl sm:text-3xl lg:text-4xl font-bold transition-all duration-300 ease-in-out sm:w-auto animate-fade-up [animation-delay:680ms] bg-gradient-to-r from-green-300 via-green-200 to-green-600 bg-clip-text text-transparent [text-shadow:0_2px_40px_rgba(0,168,0,0.45)]">
+              <div className="relative mx-auto mt-8 inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-3 text-2xl sm:text-3xl lg:text-4xl font-bold transition-all duration-300 ease-in-out sm:w-auto animate-fade-up [animation-delay:680ms] bg-gradient-to-r from-eco-300 via-eco-200 to-eco-600 bg-clip-text text-transparent [text-shadow:0_2px_40px_rgba(106,183,38,0.45)]">
                 Ambientalmente Comprometidos
               </div>
             </div>
