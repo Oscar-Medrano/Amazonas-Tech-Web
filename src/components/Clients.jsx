@@ -3,7 +3,6 @@ import Reveal from './Reveal'
 const LOGOS = [
   { src: '/img/pdvsa.webp', alt: 'PDVSA' },
   { src: '/img/nabep.webp', alt: 'North American Blue Energy Partners' },
-  { src: '/img/chevron-logo.png', alt: 'Chevron' },
   { src: '/img/Halliburton-Logo.png', alt: 'Halliburton' },
   { src: '/img/DPA.png', alt: 'DPA' },
   { src: '/img/BHDC.png', alt: 'BHDC' },
